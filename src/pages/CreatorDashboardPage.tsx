@@ -319,6 +319,8 @@ export default function CreatorDashboardPage() {
 							/>
 						</section>
 
+						{isKeyCreator && <KeyHolderSnapshotHistoryPanel keyId={id} />}
+
 						<section
 							className={CARD_CLASS}
 							data-testid="launch-penalty-section"
