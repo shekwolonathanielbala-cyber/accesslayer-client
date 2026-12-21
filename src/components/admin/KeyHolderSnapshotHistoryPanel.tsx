@@ -54,7 +54,7 @@ export default function KeyHolderSnapshotHistoryPanel({ keyId }: { keyId: string
     }
   };
 
-  const snapshots = query.data?.snapshots ?? [];
+  const snapshots = [...(query.data?.snapshots ?? [])].sort((a, b) => b.ledger_seq - a.ledger_seq);
   const hasMore = query.data?.has_more ?? false;
 
   return (
